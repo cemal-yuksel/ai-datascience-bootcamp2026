@@ -1,0 +1,56 @@
+{
+  "gun": 58,
+  "veri": "Kaggle Global Country Information Dataset 2023 (Elgiriyewithana, 2023)",
+  "egitim_ulke": 148,
+  "test_ulke": 38,
+  "kapsam_disi": [
+    "Vatikan",
+    "Filistin",
+    "Nauru",
+    "Kuzey Makedonya",
+    "Esvatini",
+    "Monako",
+    "Tuvalu",
+    "Lihtenştayn",
+    "Andorra"
+  ],
+  "ozellikler": [
+    "Doğum hızı",
+    "Doğurganlık",
+    "Bebek ölümü",
+    "Yaşam beklentisi",
+    "Anne ölümü",
+    "Hekim / 1000 kişi",
+    "Cepten sağlık harcaması",
+    "İlkokul okullaşma",
+    "Yükseköğretim okullaşma",
+    "Kişi başı GSYH",
+    "Kişi başı CO₂",
+    "Kentleşme",
+    "İşgücüne katılım",
+    "İşsizlik",
+    "Vergi geliri",
+    "Enflasyon",
+    "Tarım arazisi",
+    "Orman alanı",
+    "Nüfus yoğunluğu"
+  ],
+  "on_isleme": "log1p (9) + işaretli log (enflasyon) → standart ölçek → KNN doldurma (5)",
+  "pca_bilesen_kural0": 2,
+  "k_kural1": 3,
+  "final": "K-Means · ham 19",
+  "segment_adlari": {
+    "0": "Temel İhtiyaç",
+    "1": "Geçiş",
+    "2": "İleri Kalkınmış"
+  },
+  "silüet_egitim": 0.1825,
+  "silüet_test": 0.1481,
+  "yeniden_kesif_ari": 0.6413,
+  "surumler": {
+    "python": "3.13.18",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  }
+}

@@ -1,0 +1,34 @@
+﻿Ülke,Segment,Gelir grubu (DB FY2024),Silüet,Merkez oranı (d1/d2),Sınırda mı?,Sıra dışı mı?
+Ukrayna,İleri Kalkınmış,Alt-orta gelir,0.08,0.925,True,False
+Türkiye,Geçiş,Üst-orta gelir,-0.043,0.913,True,False
+Kosta Rika,Geçiş,Üst-orta gelir,-0.095,0.988,True,False
+Meksika,Geçiş,Üst-orta gelir,-0.033,0.866,True,False
+Maldivler,İleri Kalkınmış,Üst-orta gelir,0.083,0.934,True,False
+Mikronezya,Geçiş,Alt-orta gelir,0.043,0.917,True,False
+Barbados,Geçiş,Yüksek gelir,-0.056,0.966,True,False
+Birleşik Arap Emirlikleri,İleri Kalkınmış,Yüksek gelir,0.23,0.756,False,True
+Lübnan,İleri Kalkınmış,Alt-orta gelir,0.074,0.942,True,False
+Bosna-Hersek,İleri Kalkınmış,Üst-orta gelir,0.085,0.959,True,False
+Güney Afrika,Geçiş,Üst-orta gelir,0.118,0.807,False,True
+Mauritius,Geçiş,Üst-orta gelir,-0.003,0.876,True,False
+Bangladeş,Geçiş,Alt-orta gelir,0.047,0.959,True,False
+Myanmar,Temel İhtiyaç,Alt-orta gelir,0.005,0.914,True,False
+Antigua ve Barbuda,Geçiş,Yüksek gelir,-0.063,0.927,True,False
+Somali,Temel İhtiyaç,Düşük gelir,0.186,0.752,False,True
+Palau,Geçiş,Üst-orta gelir,-0.008,0.866,True,False
+Kazakistan,İleri Kalkınmış,Üst-orta gelir,0.051,0.959,True,False
+São Tomé ve Príncipe,Temel İhtiyaç,Alt-orta gelir,0.007,0.98,True,False
+Tonga,Geçiş,Üst-orta gelir,0.031,0.938,True,False
+Solomon Adaları,Temel İhtiyaç,Alt-orta gelir,0.031,0.948,True,False
+Gabon,Geçiş,Üst-orta gelir,0.072,0.887,False,True
+Moldova,Geçiş,Üst-orta gelir,0.005,0.927,True,False
+Tacikistan,Geçiş,Alt-orta gelir,0.073,0.928,True,False
+Marshall Adaları,Temel İhtiyaç,Üst-orta gelir,-0.003,0.989,True,False
+Bahamalar,Geçiş,Yüksek gelir,-0.058,0.955,True,False
+Laos,Temel İhtiyaç,Alt-orta gelir,0.014,0.932,True,False
+Malezya,İleri Kalkınmış,Üst-orta gelir,0.089,0.988,True,False
+Arjantin,İleri Kalkınmış,Üst-orta gelir,0.055,0.976,True,False
+Nepal,Geçiş,Alt-orta gelir,-0.003,0.986,True,False
+Trinidad ve Tobago,İleri Kalkınmış,Yüksek gelir,0.088,0.964,True,False
+Katar,İleri Kalkınmış,Yüksek gelir,0.253,0.73,False,True
+Lesotho,Temel İhtiyaç,Alt-orta gelir,0.067,0.906,True,True

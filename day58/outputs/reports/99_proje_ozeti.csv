@@ -1,0 +1,16 @@
+﻿Başlık,Sonuç
+Veri,"195 ülke, 35 sütun → 19 gösterge; modellenen 186 (eğitim 148 / test 38), kapsam dışı 9"
+Veri kalitesi,"Metin hâlinde sayılar, bozuk ad (São Tomé ve Príncipe), sıfır vergi geliri (Mozambik, Somali) düzeltildi; %1,8 eksik hücre KNN ile"
+Ön işleme,"log1p (9) + işaretli log (enflasyon) → standart ölçek → KNN doldurma, tek Pipeline"
+PCA (Kural 0),"Paralel analiz 2 bileşen (%55.7); Kaiser 5, %80 → 6, kırık çubuk 1"
+Segment sayısı (Kural 1),"K = 3 (silüet, DB ve CH tek başına k = 2 diyor)"
+Yarış (Kural 2),27 algoritma + taban; uygun 21; lider K-Means · ham 19 boyut (PCA'sız); en yüksek silüet HDBSCAN (uygun değil)
+PCA uzayı silüet şişmesi,"ortalama +0.214 (aynı segmentler, farklı cetvel)"
+Final (Kural 3),K-Means · ham 19 · 72 ayar içinden
+Eğitim / test silüeti,0.182 / 0.148
+Test yeniden keşif ARI · vekil ağaç sadakati (eğitim / test),0.641 · %93.9 / %81.6
+Segmentler (186 ülke),Temel İhtiyaç (54) · Geçiş (68) · İleri Kalkınmış (64)
+Dış doğrulama (Dünya Bankası FY2024),Cramér V 0.69; PC1 ↔ gelir sırası ρ = 0.88
+Paketler (Kural 4),Temel İhtiyaç: Sağlık + Eğitim · Geçiş: Ekonomi ve kamu maliyesi · İleri Kalkınmış: İklim ve çevre
+Kısa liste ilk 5,"Somali, Çad, Orta Afrika Cumhuriyeti, Güney Sudan, Nijer"
+Adalet,"bölge Cramér V 0.65; medyan doldurmayla değişen 7 ülke; sınırdaki 28, sıra dışı 6"

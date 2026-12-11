@@ -1,0 +1,13 @@
+﻿Doldurma,Log,Ölçek,Kararlılık (ARI),Denge (1−Gini η²),En baskın gösterge,En baskın η²,En küçük segment %,Ad
+medyan,yok,minmax,0.839,0.5471,Bebek ölümü,0.8067,25.0,medyan · log yok · minmax
+medyan,yok,standart,0.8196,0.5612,Bebek ölümü,0.7928,25.6757,medyan · log yok · standart
+medyan,yok,robust,0.497,0.4848,Enflasyon,0.921,1.3514,medyan · log yok · robust
+medyan,var,minmax,0.9019,0.5319,Doğum hızı,0.776,30.4054,medyan · log var · minmax
+medyan,var,standart,0.8889,0.5365,Doğum hızı,0.7876,29.7297,medyan · log var · standart
+medyan,var,robust,0.8295,0.5694,Doğum hızı,0.6795,10.1351,medyan · log var · robust
+knn,yok,minmax,0.8518,0.5507,Bebek ölümü,0.7995,24.3243,knn · log yok · minmax
+knn,yok,standart,0.7918,0.5549,Bebek ölümü,0.8019,25.0,knn · log yok · standart
+knn,yok,robust,0.5081,0.4848,Enflasyon,0.921,1.3514,knn · log yok · robust
+knn,var,minmax,0.9066,0.5358,Doğum hızı,0.7786,29.7297,knn · log var · minmax
+knn,var,standart,0.8739,0.5406,Doğum hızı,0.7782,29.0541,knn · log var · standart
+knn,var,robust,0.8024,0.5683,Doğum hızı,0.697,10.1351,knn · log var · robust

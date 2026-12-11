@@ -1,0 +1,6 @@
+﻿,Aile,Segment,Gürültü %,En küçük %,Silüet,Davies-Bouldin,Calinski-Harabasz,Silüet (PCA uzayı),Kararlılık (ARI),Süre (sn),Uzay,Uygun,Bileşik sıra
+K-Means · ham 19,K-Means,3.0,0.0,29.0541,0.1825,1.7659,52.2343,0.3967,0.8917,0.0114,ham 19,True,15.75
+K-Means · PCA 6,K-Means,3.0,0.0,28.3784,0.183,1.7701,52.2414,0.4041,0.8765,0.0101,PCA 6,True,17.25
+Bulanık C-Ortalamalar · PCA 5,Bulanık C-Ortalamalar,3.0,0.0,29.0541,0.1823,1.7834,52.2154,0.4044,0.9072,0.0028,PCA 5,True,17.75
+Spektral (komşuluk 16) · PCA 4,Spektral,3.0,0.0,28.3784,0.1773,1.7113,51.367,0.4,0.8973,0.0112,PCA 4,True,18.125
+Bulanık C-Ortalamalar · PCA 4,Bulanık C-Ortalamalar,3.0,0.0,28.3784,0.1834,1.7765,52.1537,0.4071,0.8797,0.0025,PCA 4,True,18.25

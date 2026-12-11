@@ -1,0 +1,6 @@
+﻿,Eğitim,Test
+Silüet ↑,0.1825,0.1481
+Davies-Bouldin ↓,1.7659,1.822
+Calinski-Harabasz ↑,52.2343,12.2568
+Yeniden keşif ARI ↑,,0.6413
+Vekil ağaç sadakati ↑,0.9392,0.8158

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=38&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=860&lines=Veri+Bilimi+%26+Makine+%C3%96%C4%9Frenmesi+2026;57+G%C3%BCn+Tamamland%C4%B1+%C2%B7+Hedef+70+G%C3%BCn;Python%27dan+HDBSCAN%27e+U%C3%A7tan+Uca+Yolculuk;YBS+G%C3%B6z%C3%BCyle%2C+D%C3%BCr%C3%BCst+Skorlarla" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=38&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=860&lines=Veri+Bilimi+%26+Makine+%C3%96%C4%9Frenmesi+2026;58+G%C3%BCn+Tamamland%C4%B1+%C2%B7+Hedef+70+G%C3%BCn;Python%27dan+PCA+%2B+K%C3%BCmelemeye+U%C3%A7tan+Uca+Yolculuk;YBS+G%C3%B6z%C3%BCyle%2C+D%C3%BCr%C3%BCst+Skorlarla" alt="Typing SVG" />
 
 <br/>
 
@@ -10,8 +10,8 @@
 <br/>
 
 <!-- ILERLEME:ROZET -->
-[![İlerleme](https://img.shields.io/badge/%C4%B0lerleme-57%2F70_g%C3%BCn_(%2581)-success?style=for-the-badge)](#️-öğrenme-yolculuğu)
-[![Son Gün](https://img.shields.io/badge/Son_G%C3%BCn-Day_57_%C2%B7_DBSCAN_%26_HDBSCAN-6f42c1?style=for-the-badge)](./day57/)
+[![İlerleme](https://img.shields.io/badge/%C4%B0lerleme-58%2F70_g%C3%BCn_(%2583)-success?style=for-the-badge)](#️-öğrenme-yolculuğu)
+[![Son Gün](https://img.shields.io/badge/Son_G%C3%BCn-Day_58_%C2%B7_PCA_%2B_K%C3%BCmeleme-6f42c1?style=for-the-badge)](./day58/)
 [![Lisans](https://img.shields.io/badge/Lisans-MIT-blue?style=for-the-badge)](LICENSE)
 <!-- /ILERLEME:ROZET -->
 
@@ -41,24 +41,24 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://img.shields.io/badge/57-G%C3%BCn-success?style=flat-square" /><br/>
+      <img src="https://img.shields.io/badge/58-G%C3%BCn-success?style=flat-square" /><br/>
       <b>Tamamlanan Gün</b><br/><sub>Hedef: 70</sub>
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/68-Notebook-orange?style=flat-square" /><br/>
+      <img src="https://img.shields.io/badge/70-Notebook-orange?style=flat-square" /><br/>
       <b>Ders Notu</b><br/><sub>çalıştırılmış, çıktılı</sub>
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/32-Veri_Seti-blue?style=flat-square" /><br/>
+      <img src="https://img.shields.io/badge/33-Veri_Seti-blue?style=flat-square" /><br/>
       <b>Gerçek & Senaryo Verisi</b><br/><sub>CSV · XLSX · SQLite</sub>
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/15-Algoritma_Yar%C4%B1%C5%9F%C4%B1-red?style=flat-square" /><br/>
+      <img src="https://img.shields.io/badge/16-Algoritma_Yar%C4%B1%C5%9F%C4%B1-red?style=flat-square" /><br/>
       <b>Model Yarışı</b><br/><sub>12–29 algoritmalık</sub>
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/66-Animasyon-blueviolet?style=flat-square" /><br/>
-      <b>GIF Animasyon</b><br/><sub>+ 490 grafik, 750 SVG</sub>
+      <img src="https://img.shields.io/badge/76-Animasyon-blueviolet?style=flat-square" /><br/>
+      <b>GIF Animasyon</b><br/><sub>+ 519 grafik, 815 SVG</sub>
     </td>
   </tr>
 </table>
@@ -68,7 +68,7 @@
 
 <!-- ILERLEME:CUBUK -->
 ```text
-Gün 57 / 70   ████████████████░░░░   %81   ·   Son durak: DBSCAN & HDBSCAN · Sıradaki: Day 58
+Gün 58 / 70   █████████████████░░░   %83   ·   Son durak: PCA + Kümeleme · Sıradaki: Day 59
 ```
 <!-- /ILERLEME:CUBUK -->
 
@@ -104,7 +104,7 @@ Gün 57 / 70   ████████████████░░░░   %8
 | **[🎯 Bootcamp Hakkında](#-bootcamp-hakkında)** | Vizyon, yaklaşım, ilkeler |
 | **[🗺️ Öğrenme Yolculuğu](#️-öğrenme-yolculuğu)** | 13 durakta 70 günlük rota |
 | **[📚 Gün Gün Müfredat](#-gün-gün-müfredat)** | Her günün başlığı, verisi ve notebook'u |
-| **[🏆 Proje Vitrini](#-proje-vitrini-day-4357)** | Day 43–57 senaryoları ve öne çıkan sonuçlar |
+| **[🏆 Proje Vitrini](#-proje-vitrini-day-4358)** | Day 43–58 senaryoları ve öne çıkan sonuçlar |
 | **[🎬 Animasyon Galerisi](#-animasyon-galerisi)** | Notebook'lardan seçme GIF'ler |
 | **[🧱 Bir Günün Anatomisi](#-bir-günün-anatomisi)** | Klasör yapısı ve ders standardı |
 | **[📂 Veri Setleri](#-veri-setleri)** | Sektörlere göre veri haritası |
@@ -140,7 +140,7 @@ Gün 57 / 70   ████████████████░░░░   %8
 🎯 Sıfırdan Uçtan Uca:
   - Day 1: Bilgisayar nasıl çalışır, Python'a ilk adım
   - Day 13-29: SQL, istatistik, NumPy, Pandas, görselleştirme, EDA
-  - Day 30-57: Regresyondan kümelemeye makine öğrenmesi
+  - Day 30-58: Regresyondan kümelemeye makine öğrenmesi
 
 💡 Kavram + Proje İkilisi (Day 46'dan beri):
   - Kavram notebook'u: elle hesap, animasyon, sezgi
@@ -276,13 +276,13 @@ Gün 57 / 70   ████████████████░░░░   %8
 <td align="center" width="23%">
 <img src="https://img.icons8.com/fluency/96/000000/puzzle.png" width="72"/><br/>
 <b>🧩 Kümeleme</b><br/><b>(Gözetimsiz)</b><br/>
-<sub>Gün 55–57</sub><br/><code>✅ 3 gün</code>
+<sub>Gün 55–58</sub><br/><code>✅ 4 gün</code>
 </td>
 <td align="center" width="2%"><b>➜</b></td>
 <td align="center" width="23%">
 <img src="https://img.icons8.com/fluency/96/000000/rocket.png" width="72"/><br/>
 <b>🚀 Son Etap</b><br/><b>(planlanıyor)</b><br/>
-<sub>Gün 58–70</sub><br/><code>🔜 13 gün</code>
+<sub>Gün 59–70</sub><br/><code>🔜 12 gün</code>
 </td>
 </tr>
 </table>
@@ -319,12 +319,12 @@ Gün 57 / 70   ████████████████░░░░   %8
 <sub>EDA, Regresyon, Klasik Sınıflandırma</sub>
 </td>
 <td align="center" width="20%">
-<img src="https://img.shields.io/badge/Gün_43–57-✅_Tamam-red?style=for-the-badge" /><br/>
+<img src="https://img.shields.io/badge/Gün_43–58-✅_Tamam-red?style=for-the-badge" /><br/>
 🔴 <code>İleri</code><br/>
 <sub>Boosting, PCA, Kümeleme</sub>
 </td>
 <td align="center" width="20%">
-<img src="https://img.shields.io/badge/Gün_58–70-🔜_Yolda-blueviolet?style=for-the-badge" /><br/>
+<img src="https://img.shields.io/badge/Gün_59–70-🔜_Yolda-blueviolet?style=for-the-badge" /><br/>
 🟣 <code>Uzman</code><br/>
 <sub>Son etap</sub>
 </td>
@@ -513,7 +513,7 @@ Gün 57 / 70   ████████████████░░░░   %8
 </details>
 
 <details open>
-<summary><b>🔷 Modül 12: Unsupervised Learning · Clustering</b> <code>Gün 55–57</code> <code>🟣 Uzman</code> <code>✅</code></summary>
+<summary><b>🔷 Modül 12: Unsupervised Learning · Clustering</b> <code>Gün 55–58</code> <code>🟣 Uzman</code> <code>✅</code></summary>
 
 <br/>
 
@@ -522,12 +522,13 @@ Gün 57 / 70   ████████████████░░░░   %8
 | 55 | 🛒 **Day 55 · Benzer olan bir araya, müşteriden takımyıldız: K-Means ve 28 algoritmanın yarışı** | Customer Personality (2.240 müşteri) | [📘](day55/) |
 | 56 | 🌳 **Day 56 · Benzerden aileye, ülkelerden soy ağacı: Hiyerarşik Kümeleme ve 27 algoritmanın yarışı** | Country Data (167 ülke) | [📘](day56/) |
 | 57 | 🌃 **Day 57 · Kalabalığı bul, yalnızı tanı: DBSCAN, HDBSCAN ve New York'un 53 Airbnb odağı** | NYC Airbnb (48.895 ilan) | [📘](day57/) |
+| 58 | 🌐 **Day 58 · Önce sıkıştır, sonra grupla: PCA + kümeleme ile kalkınma atlası ve 27 algoritmanın yarışı** | Global Country Information 2023 (195 ülke) | [📘](day58/) |
 
 </details>
 
 <!-- YENI-GUN-BURAYA: Day 58+ satırları "Modül 13" tablosuna eklenir -->
 <details>
-<summary><b>🔷 Modül 13: Son Etap</b> <code>Gün 58–70</code> <code>🟣 Uzman</code> <code>🔜 Planlanıyor</code></summary>
+<summary><b>🔷 Modül 13: Son Etap</b> <code>Gün 59–70</code> <code>🟣 Uzman</code> <code>🔜 Planlanıyor</code></summary>
 
 <br/>
 
@@ -535,7 +536,7 @@ Gün 57 / 70   ████████████████░░░░   %8
 
 | Gün | Başlık | Veri | 📓 |
 |:--:|:--|:--|:--:|
-| 58–70 | 🔜 *Yakında* | — | — |
+| 59–70 | 🔜 *Yakında* | — | — |
 
 </details>
 
@@ -545,7 +546,7 @@ Gün 57 / 70   ████████████████░░░░   %8
 
 <br/>
 
-## 🏆 **Proje Vitrini (Day 43–57)**
+## 🏆 **Proje Vitrini (Day 43–58)**
 
 <div align="center">
 
@@ -576,6 +577,7 @@ Gün 57 / 70   ████████████████░░░░   %8
 | [55](day55/) | Müşteri segmentasyonu | **28** kümeleme | K-Medoids (k = 3): silüet test **0,275**, 3 segment | En yüksek silüet "tek dev segment" tuzağı olabilir |
 | [56](day56/) | İnsani yardım için ülke segmentleri | **27** kümeleme | Konsensüs hiyerarşik: EAGÜ kesinliği **%80**, duyarlılığı **%90** | Ward deterministik ama kararlı değil |
 | [57](day57/) | Kısa dönem kiralama denetimi | **23** + taban | HDBSCAN-yaprak: **53 odak**, DBCV test **0,107** | Ders kitabı dirseği ilanların %98,5'ini tek odağa koyar |
+| [58](day58/) | Kalkınma fonu için ülke atlası | **27** kümeleme | K-Means (PCA'sız, K = 3): Dünya Bankası gelir grubuyla Cramér V **0,69**, ρ **0,88** | PCA uzayında ölçülen silüet ortalama +0,214 şişer; PCA final modele girmedi |
 
 </div>
 
@@ -592,32 +594,32 @@ Gün 57 / 70   ████████████████░░░░   %8
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="day44/outputs/figures/07_orman_buyuyor.gif" width="100%"/><br/>
-<sub>🌲 Day 44 · Orman büyüyor</sub>
-</td>
-<td align="center" width="50%">
 <img src="day49/outputs/figures/kavram_05_bolunme_tarayici.gif" width="100%"/><br/>
 <sub>🔭 Day 49 · XGBoost bölünme tarayıcısı</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
 <img src="day53/outputs/figures/09_lambda_dugmesi.gif" width="100%"/><br/>
 <sub>📐 Day 53 · Box-Cox λ düğmesi</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="50%">
 <img src="day54/outputs/figures/06_pca_3b_donus.gif" width="100%"/><br/>
 <sub>🫘 Day 54 · PCA'da 3B dönüş</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
 <img src="day56/outputs/figures/15_segmentler_3b.gif" width="100%"/><br/>
 <sub>🌳 Day 56 · Ülke segmentleri 3B</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="50%">
 <img src="day57/outputs/figures/14_odak_daglari.gif" width="100%"/><br/>
 <sub>🌃 Day 57 · New York'un "odak dağları"</sub>
+</td>
+<td align="center" width="50%">
+<img src="day58/outputs/figures/kavram_04_golge.gif" width="100%"/><br/>
+<sub>🌐 Day 58 · PCA: en geniş gölgeyi arayan fener</sub>
 </td>
 </tr>
 </table>
@@ -692,7 +694,7 @@ dayNN/
 
 <div align="center">
 
-### 🗃️ **32 veri dosyası, 8 sektör**
+### 🗃️ **33 veri dosyası, 8 sektör**
 
 <table>
 <tr>
@@ -731,7 +733,7 @@ dayNN/
 <td align="center" width="25%">
 <img src="https://img.icons8.com/fluency/96/000000/financial-growth-analysis.png" width="48"/><br/>
 <b>🌍 Bilim & Toplum</b><br/>
-<sub>• SDSS gökyüzü (D49)<br/>• Dry Bean (D54)<br/>• Country Data (D56)<br/>• Cezayir yangınları (D32)<br/>• Iris (D40)</sub>
+<sub>• SDSS gökyüzü (D49)<br/>• Dry Bean (D54)<br/>• Country Data (D56)<br/>• Global Country Information 2023 (D58)<br/>• Cezayir yangınları (D32)<br/>• Iris (D40)</sub>
 </td>
 <td align="center" width="25%">
 <img src="https://img.icons8.com/fluency/96/000000/movie.png" width="48"/><br/>
@@ -858,7 +860,7 @@ venv\Scripts\activate         # Windows
 Day 45'ten itibaren her günün klasöründe kendi `requirements.txt` dosyası vardır:
 
 ```bash
-pip install -r day57/requirements.txt
+pip install -r day58/requirements.txt
 ```
 
 Önceki günler için temel paketler yeterlidir:
@@ -888,7 +890,7 @@ VS Code kullanıyorsanız Python ve Jupyter eklentilerini kurup `.ipynb` dosyas�
 ### 🎉 **Hazırsınız! Yolculuk Başlasın!**
 
 [![Start Learning](https://img.shields.io/badge/🚀_Hemen_Başla-Day_01-success?style=for-the-badge)](./day01/)
-[![Son Gün](https://img.shields.io/badge/🌃_Son_Gün-Day_57-6f42c1?style=for-the-badge)](./day57/)
+[![Son Gün](https://img.shields.io/badge/🌐_Son_Gün-Day_58-6f42c1?style=for-the-badge)](./day58/)
 
 </div>
 

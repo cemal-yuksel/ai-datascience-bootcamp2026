@@ -1,0 +1,12 @@
+﻿Bulgu,Karar,Gerekçe
+"Metin hâlinde sayılar ($, %, binlik virgül)",Sayıya çevir,Aksi hâlde sütunlar 'kategori' sanılır; dönüşüm satır bazlıdır.
+Sütun adında satır sonu ('Density\n(P/Km2)'),Adı düzelt,Kod okunurluğu; içerik değişmez.
+São Tomé ve Príncipe adı bozuk (S�����…),Adı düzelt,Sıradaki konum ve harf sayısı tek bir ülkeyi gösteriyor; Dünya Bankası kodu STP ile eşlendi.
+Şehir adlarında bozuk karakterler,Dokunma,Başkent ve en büyük şehir modelde kullanılmıyor.
+"Toplam GSYH, nüfus, CO₂, kentli nüfus",Kişi başına / orana çevir,Büyüklük değil gelişmişlik ölçmek istiyoruz; Çin ile Malta 'büyüklükten' benzeşmemeli.
+"Vergi geliri = 0 (Mozambik, Somali)",Eksik (NaN) yap,Sıfır vergi geliri bir devlet için imkânsız; büyük olasılıkla 'veri yok' sıfırla yazılmış.
+Göstergelerinin > %30'u eksik 9 ülke,"Kümelemeden çıkar, sonda ayrıca değerlendir","19 göstergenin 6–19'u eksikken segment, ülkenin değil doldurma yönteminin ürünü olur."
+Kalan eksik hücreler,Boru hattında KNN ile doldur,Benzer 5 ülkenin değeri; komşular YALNIZCA eğitim ülkelerinden seçilir (sızıntısız).
+"Hiperenflasyon (Güney Sudan, Venezuela)","Koru, işaretli log",Gerçek olgu; log sıkıştırması tek ülkenin ekseni ele geçirmesini önler.
+"Asgari ücret (%23 eksik), benzin fiyatı",Kullanma,Çok eksik ya da sübvansiyon kaynaklı; kalkınma profilini ölçmüyor.
+Dünya Bankası gelir grubu ve bölgesi,Kümelemede KULLANMA,"Gelir grubu dış doğrulama, bölge adalet denetimi içindir; kümelemeye girerse doğrulama anlamsızlaşır."
